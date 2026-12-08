@@ -1,0 +1,24 @@
+{
+  "pull_request": "https://github.com/ossf/scorecard/pull/5548",
+  "scorecard_head": "c8c0c672f9d45defa33bbba22202743a905676e4",
+  "scorecard_base": "315fcf486ec33d15721263037cf7d5394251e386",
+  "release_plz_action": "9e6a522cd311cdbedafbbb111a9aa82d2f97f90b",
+  "release_plz_cli": "f682d4f0a91ecdac36e6d3b44a25f2604e4fbe7e",
+  "sources": [
+    {
+      "url": "https://github.com/ossf/scorecard/blob/c8c0c672f9d45defa33bbba22202743a905676e4/checks/fileparser/github_workflow.go",
+      "raw_url": "https://raw.githubusercontent.com/ossf/scorecard/c8c0c672f9d45defa33bbba22202743a905676e4/checks/fileparser/github_workflow.go",
+      "sha256": "11f89b1b0b63261a21c28c44e5aeca43c468a8cf6c9815a1aed41198f0b46343"
+    },
+    {
+      "url": "https://github.com/release-plz/action/blob/9e6a522cd311cdbedafbbb111a9aa82d2f97f90b/action.yml",
+      "raw_url": "https://raw.githubusercontent.com/release-plz/action/9e6a522cd311cdbedafbbb111a9aa82d2f97f90b/action.yml",
+      "sha256": "dfe1e76a6b8053ffd88416acaf836f375686d2043376c2383b2818d9bdf07259"
+    },
+    {
+      "url": "https://github.com/release-plz/release-plz/blob/f682d4f0a91ecdac36e6d3b44a25f2604e4fbe7e/crates/release_plz/src/args/release.rs",
+      "raw_url": "https://raw.githubusercontent.com/release-plz/release-plz/f682d4f0a91ecdac36e6d3b44a25f2604e4fbe7e/crates/release_plz/src/args/release.rs",
+      "sha256": "6bb019c2e97a1e1cf13ebe9080865671d767432a71f8c294a8ee620a5302c0ce"
+    }
+  ]
+}

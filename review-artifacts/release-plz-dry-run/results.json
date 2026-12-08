@@ -1,0 +1,71 @@
+{
+  "reviewed_commit": "c8c0c672f9d45defa33bbba22202743a905676e4",
+  "runtime": "Go 1.27.4",
+  "command": "go test -count=1 -run ^TestReviewReleasePlzDryRun$ -v ./checks/fileparser",
+  "cases": [
+    {
+      "case": "action_default",
+      "packaging": true,
+      "expected": true
+    },
+    {
+      "case": "action_release",
+      "packaging": true,
+      "expected": true
+    },
+    {
+      "case": "action_release_pr",
+      "packaging": false,
+      "expected": false
+    },
+    {
+      "case": "action_dry_true",
+      "packaging": false,
+      "expected": false
+    },
+    {
+      "case": "action_dry_false",
+      "packaging": true,
+      "expected": false
+    },
+    {
+      "case": "action_dry_one",
+      "packaging": true,
+      "expected": false
+    },
+    {
+      "case": "action_dry_empty",
+      "packaging": true,
+      "expected": true
+    },
+    {
+      "case": "legacy_dry_false",
+      "packaging": true,
+      "expected": false
+    },
+    {
+      "case": "cli_release",
+      "packaging": true,
+      "expected": true
+    },
+    {
+      "case": "cli_release_pr",
+      "packaging": false,
+      "expected": false
+    },
+    {
+      "case": "cli_dry_run",
+      "packaging": true,
+      "expected": false
+    }
+  ],
+  "passing_cases": 7,
+  "failing_cases": 4,
+  "existing_suite": {
+    "command": "go test -count=1 -skip ^TestReviewReleasePlzDryRun$ ./checks/fileparser",
+    "result": "PASS",
+    "top_level_tests": 19,
+    "leaf_cases": 148
+  },
+  "scope": "Workflow parsing and matching. No release-plz command or package upload was executed."
+}
